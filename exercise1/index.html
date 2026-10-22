@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Food by Nguyen Vo</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-image: url(img/food-page-background.png);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; 
+  margin: 0;
+}
+
+/* Style the header */
+header {
+background-color: #666;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+    url("img/food-header-background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* padding: 30px; */
+  padding-top: 50px;
+  padding-right: 25px;
+  padding-bottom: 50px;
+  padding-left: 25px;
+  text-align: center;
+  font-size: 35px;
+  color: #FFF4E0;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+}
+
+header h2 {
+  margin: 10px;
+}
+
+/* Container for flexboxes */
+section {
+  display: -webkit-flex;
+  display: flex;
+  flex: 1; /* grow to take the leftover height, pushing the footer down */
+}
+
+/* Style the navigation menu */
+nav {
+  -webkit-flex: 1;
+  -ms-flex: 1;
+  flex: 1;
+  background: #ccc;
+  padding: 20px;
+}
+
+/* Style the list inside the menu */
+nav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+/* Food icon next to each menu item */
+nav li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+nav li img {
+  width: 28px;
+  height: 28px;
+  margin-right: 8px;
+}
+
+/* Style the content */
+article {
+  -webkit-flex: 2;
+  -ms-flex: 2;
+  flex: 2;
+  background-color: #FDF8EE;
+  background-image: url("img/article-background.svg");
+  background-repeat: repeat;
+  background-size: 240px;
+  padding: 10px 20px;
+}
+
+/* Subheader size for each cuisine title */
+article h1 {
+  font-size: 22px;
+}
+
+
+
+/* Style the footer */
+footer {
+  background-color: #777;
+  padding: 10px;
+  text-align: center;
+  color: black;
+
+}
+
+/* Responsive layout - makes the menu and the content (inside the section) sit on top of each other instead of next to each other */
+@media (max-width: 600px) {
+  section {
+    -webkit-flex-direction: column;
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+<body>
+
+
+
+<header>
+  <h2>Food</h2>
+</header>
+
+<section>
+  <nav>
+    <ul>
+      <li><img src="img/icon-eastern.svg" alt=""><a href="https://en.wikipedia.org/wiki/Asian_cuisine" target="_blank">Eastern</a></li>
+      <li><img src="img/icon-western.svg" alt=""><a href="https://en.wikipedia.org/wiki/European_cuisine" target="_blank">Western</a></li>
+      <li><img src="img/icon-fusion.svg" alt=""><a href="https://en.wikipedia.org/wiki/Fusion_cuisine" target="_blank">Fusion</a></li>
+    </ul>
+  </nav>
+  
+  <article>
+    <h1>Eastern</h1>
+    <p>Eastern cuisine covers the cooking of East, Southeast and South Asia. It is built
+      on rice and noodles, balanced with flavors like soy sauce, ginger, garlic, chili
+      and fresh herbs. Dishes such as ramen, pho, dim sum and curry are often shared
+      family-style.
+    </p>
+  </article>
+
+  <article>
+    <h1>Western</h1>
+    <p>Western cuisine comes from Europe and the Americas. It centers on bread, pasta,
+      potatoes, meat and dairy, often roasted, grilled or baked. Classics like steak,
+      pizza, burgers and pastries are usually served as individual plated courses.
+    </p>
+  </article>
+
+  <article>
+    <h1>Fusion</h1>
+    <p>Fusion cuisine blends ingredients and techniques from different food cultures
+      into something new. Korean tacos, sushi burritos and ramen burgers show how
+      cooks mix traditions to create dishes that cross borders.
+    </p>
+  </article>
+</section>
+
+<footer>
+  <p>Nguyen Vo</p>
+  <a href="https://github.com/immortal1999/245p" target="_blank">Github Repo</a>
+</footer>
+
+</body>
+</html>
+

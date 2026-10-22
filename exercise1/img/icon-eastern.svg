@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <!-- Bowl with chopsticks and steam -->
+  <g fill="none" stroke="#8B6F47" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 16 H26 C26 23 21 27 15 27 C9 27 4 23 4 16 Z"/>
+    <path d="M11 27 L12 29 H18 L19 27"/>
+    <path d="M17 14 L29 4 M20 15 L30 7"/>
+    <path d="M9 13 C7 11 11 9 9 6 M14 13 C12 11 16 9 14 6"/>
+  </g>
+</svg>

@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Wheels on Track</title>
+    <style>
+      /* older browsers -> HTML5 elements, list the block-level */
+      header,
+      section,
+      footer,
+      aside,
+      nav,
+      article,
+      figure,
+      figcaption {
+        display: block;
+      }
+
+      body {
+        color: #555555;
+        background-color: #2b2b2b;
+        background-image: url("img/racetrack.jpg");
+        background-position: center;
+        /* stretch the photo over the whole window and keep it still while scrolling */
+        background-size: cover;
+        background-attachment: fixed;
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.4em;
+        margin: 0px;
+      }
+
+      /* fixed-width box centered on the page (auto left/right margins) */
+      .wrapper {
+        width: 1200px;
+        margin: 20px auto 20px auto;
+        border: 2px solid #000000;
+        background-color: #ffffff;
+      }
+
+      header {
+        height: 160px;
+        background-image: url("img/header.svg");
+      }
+    
+      /* header banner */
+      /* image replacement: the text stays in the HTML for screen readers/search engines,
+         but is pushed off-screen so the header image shows instead */
+      h1 {
+        text-indent: -9999px;
+        width: 1200px;
+        height: 130px;
+        margin: 0px;
+      }
+
+      nav,
+      footer {
+        clear: both;
+        color: #ffffff;
+        background-color: #333333;
+        height: 30px;
+      }
+
+      nav ul {
+        margin: 0px;
+        padding: 5px 0px 5px 30px;
+      }
+
+      /* list items sit side by side to form a horizontal menu */
+      nav li {
+        display: inline;
+        margin-right: 40px;
+      }
+
+      nav li a {
+        color: #ffffff;
+      }
+
+      nav li a:hover,
+      nav li a.current {
+        color: #ff6b1a;
+      }
+
+      /* two-column layout: collection floats left (899px) next to the aside (260px + 20px padding) */
+      section.collection {
+        float: left;
+        width: 899px;
+        border-right: 1px solid #eeeeee;
+      }
+
+      /* overflow: auto makes the article grow to contain its floated figure */
+      article {
+        clear: both;
+        overflow: auto;
+        width: 100%;
+      }
+
+      hgroup {
+        margin-top: 40px;
+      }
+
+      figure {
+        float: left;
+        width: 290px;
+        height: 220px;
+        padding: 5px;
+        margin: 20px;
+        border: 1px solid #eeeeee;
+      }
+
+      figcaption {
+        font-size: 90%;
+        text-align: left;
+      }
+
+      /* source label under each caption, smaller so it doesn't compete with the car name */
+      figcaption .source {
+        display: block;
+        font-size: 85%;
+        color: #999999;
+      }
+
+      aside {
+        width: 260px;
+        float: left;
+        padding: 0px 0px 0px 20px;
+      }
+
+      /* links become blocks so each one fills its own row and the whole row is clickable */
+      aside section a {
+        display: block;
+        padding: 10px;
+        border-bottom: 1px solid #eeeeee;
+        color: #0d3b66;
+        font-weight: bold;
+        font-size: 105%;
+      }
+
+      aside section a:hover {
+        color: #ffffff;
+        background-color: #0d3b66;
+      }
+
+      a {
+        color: #d9480f;
+        text-decoration: none;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-weight: normal;
+      }
+
+      h2 {
+        margin: 10px 0px 5px 0px;
+        padding: 0px;
+        color: #222222;
+      }
+
+      /* article titles (brand names) */
+      article h2 {
+        font-weight: bold;
+        font-size: 180%;
+        color: #111111;
+      }
+
+      h3 {
+        margin: 0px 0px 10px 0px;
+        color: #0d3b66;
+        font-weight: bold;
+        font-size: 130%;
+      }
+
+      aside h2 {
+        padding: 30px 0px 10px 0px;
+        color: #0d3b66;
+      }
+
+      .photo-credits p {
+        font-size: 75%;
+        line-height: 1.3em;
+      }
+
+      footer {
+        font-size: 80%;
+        padding: 7px 0px 0px 20px;
+      }
+    </style>
+    <!-- HTML5 shiv: only loaded by Internet Explorer 8 and older (conditional comment).
+         The original googlecode URL is dead; this is the same script on a CDN. -->
+    <!--[if lt IE 9]>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js"></script>
+    <![endif]-->
+  </head>
+  <body>
+    <div class="wrapper">
+      <header>
+        <h1>Wheels on Track</h1>
+        <nav>
+          <ul>
+            <li><a href="" class="current">Home</a></li>
+            <li><a href="">Collection</a></li>
+            <li><a href="">Brands</a></li>
+            <li><a href="">Wishlist</a></li>
+            <li><a href="">About</a></li>
+          </ul>
+        </nav>
+      </header>
+      <section class="collection">
+        <article>
+          <figure>
+            <img
+              src="img/minigt-revuelto.jpg"
+              alt="Mini GT Lamborghini Revuelto in orange with its box"
+            />
+            <figcaption>
+              Mini GT Lamborghini Revuelto (#774)
+              <a
+                class="source"
+                href="https://minigt.tsm-models.com/index.php?action=product-detail&amp;id=1448"
+                >Source: minigt.tsm-models.com</a
+              >
+            </figcaption>
+          </figure>
+          <hgroup>
+            <h2>Mini GT</h2>
+            <h3>Detail on a budget</h3>
+          </hgroup>
+          <p>
+            Made by True Scale Miniatures, Mini GT packs rubber tires, real
+            mirrors and licensed liveries into a 1:64 car that still fits in a
+            normal collector's budget.
+          </p>
+        </article>
+        <article>
+          <figure>
+            <img
+              src="img/hw-rlc-countach.jpg"
+              alt="Blue Hot Wheels RLC '82 Lamborghini Countach LP 500 S"
+            />
+            <figcaption>
+              RLC '82 Lamborghini Countach
+              <a
+                class="source"
+                href="https://creations.mattel.com/products/rlc-selections-82-lamborghini-countach-lp500-s-hgw25"
+                >Source: creations.mattel.com</a
+              >
+            </figcaption>
+          </figure>
+          <hgroup>
+            <h2>Hot Wheels &amp; Mattel Creations</h2>
+            <h3>From the toy aisle to the Red Line Club</h3>
+          </hgroup>
+          <p>
+            Mainline Hot Wheels are where most of us started. Mattel Creations
+            sells the collector side: Red Line Club cars with Spectraflame paint
+            and Real Riders rubber tires, released in limited drops.
+          </p>
+        </article>
+        <article>
+          <figure>
+            <img
+              src="img/inno64-787b.jpg"
+              alt="Inno64 Mazda 787B No.18 Le Mans 1991 race car"
+            />
+            <figcaption>
+              Inno64 Mazda 787B No.18, Le Mans 1991
+              <a
+                class="source"
+                href="https://www.inno-models.com/product/mazda-787b-no-18-59th-24-hours-le-mans-1991/"
+                >Source: inno-models.com</a
+              >
+            </figcaption>
+          </figure>
+          <hgroup>
+            <h2>Inno64</h2>
+            <h3>Japanese tuner icons</h3>
+          </hgroup>
+          <p>
+            Inno64 focuses on JDM legends and race cars, with sharp paint,
+            detailed wheels and an acrylic display case in every box.
+          </p>
+        </article>
+        <article>
+          <figure>
+            <img
+              src="img/tlv-lancer-evo.jpg"
+              alt="Tomica Limited Vintage Neo Mitsubishi Lancer GSR Evolution IV in silver"
+            />
+            <figcaption>
+              TLV Neo Lancer Evolution IV
+              <a
+                class="source"
+                href="https://minicar.tomytec.co.jp/lineup/tlvneo/LV-N186/"
+                >Source: minicar.tomytec.co.jp</a
+              >
+            </figcaption>
+          </figure>
+          <hgroup>
+            <h2>Tomica Limited Vintage</h2>
+            <h3>Classic Japanese everyday cars</h3>
+          </hgroup>
+          <p>
+            Tomytec's Tomica Limited Vintage line recreates the vans, sedans
+            and work trucks that filled Japanese streets decades ago, in close
+            to 1:64 scale.
+          </p>
+        </article>
+      </section>
+      <aside>
+        <section class="brands">
+          <h2>Premium Brands</h2>
+          <a href="https://minigt.tsm-models.com/">Mini GT</a>
+          <a href="https://creations.mattel.com/">Mattel Creations</a>
+          <a href="https://www.inno-models.com/">Inno64</a>
+          <a href="https://www.tarmacworks.com/">Tarmac Works</a>
+          <a href="https://www.kyosho.com/">Kyosho</a>
+        </section>
+        <section class="contact-details">
+          <h2>Contact</h2>
+          <p>
+            1:64 Garage<br />
+            Swap meets every first Saturday<br />
+            Irvine, CA
+          </p>
+        </section>
+        <section class="photo-credits">
+          <h2>Image Sources</h2>
+          <p>
+            Car photos &copy; TSM / Mini GT, Mattel, Inno Models and Tomytec,
+            taken from each brand's official product listing and used for
+            educational purposes only.<br />
+            Header: Peking25 via Wikimedia Commons, CC BY-SA 4.0<br />
+            Background: Suzuka Circuit by Wata0929 via Wikimedia Commons, CC
+            BY-SA 4.0
+          </p>
+        </section>
+      </aside>
+      <footer>&copy; 2026 Wheels on Track</footer>
+    </div>
+    <!-- .wrapper -->
+  </body>
+</html>

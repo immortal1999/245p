@@ -1,0 +1,27 @@
+Exercise 3 - Test Environment
+
+Browsers:          Google Chrome 155.0.8059.85   
+Safari 26.5.2
+Operating system:  macOS 26.5.2 (build 25F84)
+Computer:          Apple M5
+Architecture:      arm64 (Apple Silicon)
+
+How I would test the page:
+1. Browsers: open the page in the most used browsers (Chrome, Safari, Edge,
+   Firefox), using browser usage statistics such as StatCounter to decide
+   which browsers and versions matter most.
+2. Operating systems and devices: test on Windows, macOS, Android and iOS,
+   either on real devices or with a cross-browser testing service such as
+   BrowserStack.
+3. Screen sizes: resize the window and use the browser's developer tools
+   device mode. The layout is a fixed 1200px wide, so on smaller screens
+   users have to scroll sideways; a responsive layout (percentages, flexbox,
+   media queries) would fix this.
+4. Validation: run the HTML through validator.w3.org and the CSS through
+   jigsaw.w3.org/css-validator to catch mistakes that some browsers might
+   handle differently. I would also test for WCAG rating 
+6. Accessibility: check that every image has alt text, the links can be
+   reached with the keyboard (Tab key), the text has enough color contrast,
+   and the page reads correctly with a screen reader (VoiceOver on macOS).
+7. Images and links: make sure every image loads from the img folder and
+   every link opens the correct page.

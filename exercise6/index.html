@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Front-end JS Workbench</title>
+<script src="script.js" defer></script>
+<link rel="stylesheet" href="styles.css"/>
+
+</head>
+
+
+<body>
+    <section>
+        <!-- full-width band with the GIF as a decorative background -->
+        <div class="carousel__container">
+        <div class="carousel">
+            <div class="carousel">
+            <div class="slide__container" id="slides">
+                <!-- copy of 3rd img -->
+                <img src="img/hotwheels-chevrolet-copo-camaro.jpg" id="lastClone" />
+
+                <img src="img/inno64-ferrari-f40-lb-works.jpg"  />
+                <img src="img/inno64-nissan-skyline-r34.jpg"  />
+                <img src="img/hotwheels-chevrolet-copo-camaro.jpg" />
+
+                <!-- copy of 1st img -->
+                <img src="img/inno64-ferrari-f40-lb-works.jpg" id="firstClone" />
+            </div>
+            </div>
+                <button type="button" id="prevButton" class="carousel__button carousel__button--prev" aria-controls="slides" aria-label="Previous slide">
+                    <span aria-hidden="true">&#8249;</span>
+                </button>
+                <button type="button" id="nextButton" class="carousel__button carousel__button--next" aria-controls="slides" aria-label="Next slide">
+                    <span aria-hidden="true">&#8250;</span>
+                </button>
+
+        </div>
+        </div>
+        <p class="credit">Camaro photo: Tahmid Rubayet Hossan, CC BY 4.0, via Wikimedia Commons</p>
+    </section>
+</body>
+</html>
+
+

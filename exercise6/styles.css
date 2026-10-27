@@ -1,0 +1,120 @@
+.carousel {
+  display: block;
+  position: relative;
+  margin: 0 auto;
+  width: 600px;
+  overflow: hidden;
+
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+
+}
+
+.slide__container {
+  display: inline-flex;
+  white-space: nowrap;
+  position: relative;
+  height: 600px;
+  /* inline-flex sits on the text baseline by default--> align top to match image height*/
+  vertical-align: top;
+
+}
+
+img {
+  object-fit: cover;
+  width: 600px;
+  height: 600px;
+}
+
+/* prev/next: round, frosted-glass buttons floating over the image edges */
+.carousel__button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  /* in front of the image */
+  z-index: 1; 
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 50%;
+  background: rgba(20, 20, 20, 0.45);
+  backdrop-filter: blur(6px);
+  color: #fff;
+  font-size: 32px;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.carousel__button--prev {
+  left: 16px;
+}
+
+.carousel__button--next {
+  right: 16px;
+}
+
+/* nudge the arrow glyphs so they look optically centered */
+.carousel__button span {
+  margin-top: -4px;
+}
+
+.carousel__button:hover {
+  background: rgba(230, 57, 70, 0.85);
+  transform: translateY(-50%) scale(1.1);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+}
+
+.carousel__button:active {
+  transform: translateY(-50%) scale(0.95);
+}
+
+/* visible ring for keyboard users only, mouse clicks don't show it */
+.carousel__button:focus-visible {
+  outline: 3px solid #ffd166;
+  outline-offset: 3px;
+}
+
+
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel__button {
+    transition: none;
+  }
+}
+
+
+body {
+  margin: 0;
+}
+
+/* full-width behind the carousel, uses carousel height as reference*/
+.carousel__container {
+  position: relative;
+  height: 600px;
+  overflow: hidden;
+  isolation: isolate; /* keeps the z-index: -1 background inside the container */
+}
+
+/* the GIF lives on a pseudo-element so the blur doesn't affect the carousel */
+.carousel__container::before {
+  content: "";
+  position: absolute;
+  /* expands 20 pixels from each side */
+  inset: -20px; 
+
+  /* this would fall in the back layer */
+  z-index: -1;
+  background: url("img/fuji-speedway-racetrack.gif") center / cover no-repeat;
+
+  /* add some blur effects */
+  filter: blur(6px) brightness(0.55);
+}
+
+.credit {
+  padding: 0 16px;
+}

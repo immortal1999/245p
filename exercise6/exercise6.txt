@@ -1,0 +1,26 @@
+Exercise 6 - Carousel
+
+1. Buttons
+I replaced the div-based prev/next controls with real <button> elements,
+because buttons work with the keyboard and screen readers by default.
+I also added labels so screen readers know what each button does.
+The JavaScript still works because the button ids stayed the same.
+
+2. Button styling
+The buttons are now round, semi-transparent arrows that sit on top of the
+left and right sides of the image. They change color and size slightly
+when hovered or clicked, and show an outline when focused with the keyboard.
+
+3. Carousel styling
+I gave the carousel rounded corners and a shadow, and fixed a small gap
+that was showing under the images.
+
+4. Background GIF
+I added a full-width racetrack GIF behind the carousel. It is blurred and
+darkened so it doesn't distract from the images. The blur is applied to a
+separate background layer so the carousel itself stays sharp.
+
+Image sources
+- Ferrari F40 and Nissan Skyline photos: public domain, Wikimedia Commons
+- Hot Wheels Camaro photo: Tahmid Rubayet Hossan, CC BY 4.0, Wikimedia Commons
+- Background GIF: made from "Fuji Speedway" video, public domain, Wikimedia Commons

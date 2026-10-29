@@ -1,0 +1,5 @@
+--
+navigate to the client folder:
+cd client
+then start the local server:
+npm start

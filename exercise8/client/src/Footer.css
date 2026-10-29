@@ -1,0 +1,17 @@
+.footer {
+   color: white;
+   text-align: center;
+   height: 68px; /* same height as the gif */
+   line-height: 68px; /* center the text vertically */
+   background-color: #2b2b2b; 
+   background-image: url("./img/racetrack.gif");
+   background-repeat: repeat-x; /* repeat sideways*/
+}
+
+.footer p {
+   display: inline-block;
+   margin: 0;
+   padding: 0 16px;
+   line-height: 28px;
+   background-color: #2b2b2b;
+}

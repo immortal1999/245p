@@ -1,0 +1,43 @@
+
+.sidenav {
+  /* starts below the header, then sticks to the top of the window
+     once the header has scrolled away */
+  position: sticky;
+  top: 0;
+  align-self: flex-start;
+  height: 100vh;
+  width: 0; /* closed */
+  flex-shrink: 0;
+  background-color: #111;
+  overflow-x: hidden;
+  padding-top: 20px;
+  transition: width 0.3s;
+}
+
+.sidenav.open {
+  width: 160px;
+}
+
+.sidenav a {
+  white-space: nowrap; /* don't wrap while the sidebar is opening */
+  padding: 6px 8px 6px 16px;
+  text-decoration: none;
+  font-size: 25px;
+  color: #818181;
+  display: block;
+}
+
+.sidenav a:hover {
+  color: #f1f1f1;
+}
+
+.main {
+  margin-left: 160px; /* Same as the width of the sidenav */
+  font-size: 28px; /* Increased text to enable scrolling */
+  padding: 0px 10px;
+}
+
+@media screen and (max-height: 450px) {
+  .sidenav {padding-top: 15px;}
+  .sidenav a {font-size: 18px;}
+}

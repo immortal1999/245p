@@ -1,0 +1,93 @@
+.weather-container {
+  font-family: "Courier New", Courier, monospace;
+  padding: 8px 10px;
+  margin: 4px 0;
+  background-color: #1e1e24;
+  color: #fff;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  border: 2px solid #4a4a5a;
+  border-radius: 2px;
+  box-shadow: 3px 3px 0px rgba(0, 0, 0, 0.5);
+  line-height: 1.2;
+}
+
+.weather-header {
+  text-align: center;
+  margin-bottom: 2px;
+  font-size: 14px;
+  font-weight: bold;
+  text-shadow: 1px 1px 0px #000;
+  letter-spacing: 1px;
+}
+
+.weather-subheader {
+  text-align: center;
+  margin-bottom: 6px;
+  font-size: 10px;
+  color: #a0a0a0;
+  letter-spacing: 1px;
+}
+
+/* Sky Canvas */
+.weather-canvas {
+  display: flex;
+  flex-direction: column;
+  padding: 6px 8px;
+  border: 2px solid #111;
+  box-shadow: 2px 2px 0px #000;
+  transition: background-color 0.5s ease;
+}
+
+/* sky color gets darker as cloud cover goes up */
+.weather-canvas.clear {
+  background-color: #87ceeb;
+}
+
+.weather-canvas.few {
+  background-color: #7ab8d4;
+}
+
+.weather-canvas.scattered {
+  background-color: #6d9ebf;
+}
+
+.weather-canvas.broken {
+  background-color: #5b85a3;
+}
+
+.weather-canvas.overcast {
+  background-color: #4a657a;
+}
+
+.weather-row {
+  display: flex;
+}
+
+.weather-pixel {
+  width: 6px;
+  height: 6px;
+  box-sizing: border-box;
+}
+
+/* pixel colors */
+.weather-pixel.sky {
+  background-color: transparent;
+}
+
+.weather-pixel.body {
+  background-color: #ffffff;
+}
+
+.weather-pixel.outline {
+  background-color: #364f6b;
+}
+
+.weather-pixel.shadow {
+  background-color: #c2cdd6;
+}
+
+.weather-pixel.overcastBody {
+  background-color: #748796;
+}

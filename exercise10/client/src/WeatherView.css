@@ -1,0 +1,24 @@
+/* React Transition Group fade in/out */
+.fade-enter {
+  opacity: 0;
+}
+
+.fade-enter-active {
+  opacity: 1;
+  transition: opacity 500ms;
+}
+
+.fade-exit {
+  opacity: 1;
+}
+
+.fade-exit-active {
+  opacity: 0;
+  transition: opacity 500ms;
+}
+
+
+.weatherInfo {
+  padding: 10px;
+  line-height: 1.5;
+}

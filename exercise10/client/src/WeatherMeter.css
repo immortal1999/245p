@@ -1,0 +1,69 @@
+.meterContainer {
+  font-family: "Courier New", Courier, monospace;
+  padding: 8px 10px;
+  margin: 4px 0;
+  background-color: #1e1e24;
+  color: #fff;
+  display: inline-block;
+  border: 2px solid #4a4a5a;
+  border-radius: 2px;
+  box-shadow: 3px 3px 0px rgba(0, 0, 0, 0.5);
+  line-height: 1.2;
+}
+
+.meterHeader {
+  text-align: center;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  text-shadow: 1px 1px 0px #000;
+  letter-spacing: 1px;
+}
+
+/* Pixelated Meter Bar */
+.meterWrapper {
+  display: flex;
+  background-color: #000;
+  padding: 2px;
+  border: 2px solid #333;
+}
+
+.segment {
+  width: 8px;
+  height: 14px;
+  margin: 0 1px;
+  box-sizing: border-box;
+  background-color: #1a1a1a;
+  border: 1px solid transparent;
+}
+
+.segment.active {
+  border: 1px solid rgba(0, 0, 0, 0.3);
+}
+
+.segment.cold {
+  background-color: #3b82f6;
+}
+
+.segment.cool {
+  background-color: #22c55e;
+}
+
+.segment.warm {
+  background-color: #eab308;
+}
+
+.segment.hot {
+  background-color: #ef4444;
+}
+
+/* Min / Max Labels */
+.meterLabels {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 4px;
+  color: #a0a0a0;
+  font-weight: bold;
+  font-size: 10px;
+}

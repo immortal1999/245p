@@ -1,0 +1,170 @@
+.wind-container {
+  font-family: "Courier New", Courier, monospace;
+  padding: 8px 10px;
+  margin: 4px 0;
+  background-color: #1e1e24;
+  color: #fff;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  border: 2px solid #4a4a5a;
+  border-radius: 2px;
+  box-shadow: 3px 3px 0px rgba(0, 0, 0, 0.5);
+  line-height: 1.2;
+}
+
+.wind-header {
+  text-align: center;
+  margin-bottom: 2px;
+  font-size: 14px;
+  font-weight: bold;
+  text-shadow: 1px 1px 0px #000;
+}
+
+.wind-subheader {
+  text-align: center;
+  margin-bottom: 6px;
+  font-size: 10px;
+  color: #a0a0a0;
+  letter-spacing: 1px;
+}
+
+.wind-direction {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 6px;
+  font-size: 10px;
+  color: #a0a0a0;
+  letter-spacing: 1px;
+}
+
+.wind-arrow {
+  display: inline-block; /* needed so the arrow can rotate */
+  font-size: 14px;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* Sky Canvas (dotted blue sky) */
+.wind-canvas {
+  background-color: #5aa5e8;
+  /* halftone dots on top of a blue gradient (darker at the top, lighter below) */
+  background-image: radial-gradient(rgba(255, 255, 255, 0.3) 20%, transparent 22%),
+    linear-gradient(#3a8de0, #a6d4f5);
+  background-size: 6px 6px, 100% 100%;
+  border: 2px solid #111;
+  box-shadow: 2px 2px 0px #000;
+  overflow: hidden;
+}
+
+.wind-scene {
+  position: relative;
+  width: 144px;
+  height: 210px;
+}
+
+.wind-branch {
+  position: absolute;
+  top: 10px;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  z-index: 2;
+}
+
+.wind-chime {
+  position: absolute;
+  top: 46px; /* lines up with where the string hangs from the branch */
+  left: 18px; /* chime column 6 (the string) sits under branch column 9 */
+  display: flex;
+  flex-direction: column;
+  z-index: 1;
+  transform-origin: 39px 0px; /* top of the string */
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* small wobble; speed is set from the JS through --flutter-speed */
+@keyframes flutter {
+  0% {
+    transform: rotate(-2deg);
+  }
+  50% {
+    transform: rotate(4deg);
+  }
+  100% {
+    transform: rotate(-2deg);
+  }
+}
+
+.wind-flutter {
+  transform-origin: top center;
+  animation: flutter var(--flutter-speed) ease-in-out infinite;
+}
+
+.wind-row {
+  display: flex;
+}
+
+.wind-pixel {
+  width: 6px;
+  height: 6px;
+  box-sizing: border-box;
+}
+
+/* 8-bit Color Palette */
+.wind-pixel.empty {
+  background-color: transparent;
+}
+
+.wind-pixel.branchDark {
+  background-color: #6b3a2e;
+}
+
+.wind-pixel.branchLight {
+  background-color: #9c5a44;
+}
+
+.wind-pixel.leaves {
+  background-color: #2fa89c;
+}
+
+.wind-pixel.string {
+  background-color: #8a4a3a;
+}
+
+.wind-pixel.bellOutline {
+  background-color: #3c78b8;
+}
+
+.wind-pixel.bellGlass {
+  background-color: #a9dcf5;
+}
+
+.wind-pixel.bellHighlight {
+  background-color: #ffffff;
+}
+
+.wind-pixel.patternPink {
+  background-color: #f48fb1;
+}
+
+.wind-pixel.patternYellow {
+  background-color: #f6c945;
+}
+
+.wind-pixel.paperOutline {
+  background-color: #c8a878;
+}
+
+.wind-pixel.paperBody {
+  background-color: #f3e3b5;
+}
+
+.wind-pixel.paperCircle {
+  background-color: #e6c45c;
+}
+
+.wind-pixel.leavesLight {
+  background-color: #6fd6c8;
+}

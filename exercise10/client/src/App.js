@@ -1,33 +1,45 @@
-import "./App.css";
-import LoginForm from "./LoginForm";
+import { useState } from "react";
+import './App.css';
+import "./Header.css";
+
+// External Libraries
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 // Components
 import Header from "./Header";
 import Footer from "./Footer";
+import SideBar from "./SideBar";
 
+import WeatherView from "./WeatherView";
+import ExampleDataView from "./ProductView";
+import ProductView from "./ProductView";
 
 function App() {
+  const [sidebarOpen, setSidebarOpen] = useState(true);
 
-  // we are calling the LoginForm component in the actual render of the App
-
-  // we are also writing a handleSubmit function that will be the output of our form and
-  // that could be the interface to a connected backend service
-  const handleSubmit = (data) => {
-    const json = JSON.stringify(data, null, 4);
-    console.clear(); // clearing previous console logs
-    console.log(json); // showing what we actually submitted thru the form
-  };
+  const toggleSidebar = () => setSidebarOpen(!sidebarOpen);
 
   return (
+    <>
     <div className="App">
-      <Header />
-      <main className="layout">
-        <LoginForm onSubmit={handleSubmit}/>
-      </main>
-      <Footer />
-    </div>
+      <BrowserRouter>
+        <Header onMenuClick={toggleSidebar}/>{}
+        <div className="layout">
+          <SideBar isOpen={sidebarOpen}/>
+          <Routes>
+            <Route index element={<WeatherView />} />
+            <Route path="productview" element={<ProductView />}></Route>
+          </Routes>
+        </div>
 
+
+
+        <Footer/>
+      </BrowserRouter>
+    </div>
+    </>
   );
+
 }
 
 export default App;

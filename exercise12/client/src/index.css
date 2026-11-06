@@ -1,0 +1,30 @@
+/* Global tokens and resets */
+:root {
+  --cream: #fdf8ee;
+  --paper: #fffdf8;
+  --brown: #8b4513;
+  --ink: #4a3b2a;
+  --tomato: #d9534f;
+  --olive: #6b7a3a;
+  --shadow: 0 4px 14px rgba(74, 59, 42, 0.15);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
+  color: var(--ink);
+  background-color: var(--cream);
+  background-image: url("img/food-page-background.png");
+}
+
+h1 {
+  color: var(--brown);
+}
+
+p {
+  line-height: 1.6;
+}

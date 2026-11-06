@@ -1,0 +1,60 @@
+.cuisineView {
+  background-color: var(--paper);
+  background-image: url("img/article-background.svg");
+  background-size: 240px;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  padding: 24px 28px;
+}
+
+.backButton {
+  background: none;
+  border: 2px solid var(--brown);
+  border-radius: 6px;
+  color: var(--brown);
+  cursor: pointer;
+  font: inherit;
+  padding: 4px 12px;
+}
+
+.backButton:hover {
+  background-color: var(--brown);
+  color: #fff;
+}
+
+.cuisineHeading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cuisineHeading img {
+  width: 48px;
+  height: 48px;
+}
+
+.dishList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+}
+
+.dishList li {
+  background-color: #f6ead3;
+  border-radius: 999px;
+  padding: 4px 12px;
+}
+
+.cuisineView a {
+  color: var(--tomato);
+}
+
+.pager {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px dashed #d8c7a8;
+  margin-top: 24px;
+  padding-top: 16px;
+}

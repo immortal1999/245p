@@ -1,0 +1,125 @@
+/* Pixel-art login, matching the pixel car logo (img/pixelcar.svg).
+   Colors from the logo: red #e0301e, black #1a1a1a / #333333,
+   windshield blue #9fd8ff, chrome #c0c0c0, headlight yellow #ffd60a */
+
+/* retro pixel fonts from Google Fonts:
+   Press Start 2P for labels/button, VT323 (narrower, easier to read) for typed text */
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap");
+
+/* The pixel border trick: four hard box-shadows (top, bottom, left, right)
+   leave the corners empty, so the box gets "notched" pixel corners.
+   A fifth shadow, offset with no blur, is the chunky drop shadow. */
+
+/* the card */
+form {
+  position: relative;
+  display: flex;
+  flex-direction: column; /* stack the text, inputs and button */
+  gap: 8px;
+  width: 100%;
+  max-width: 300px;
+  margin: 60px 24px;
+  padding: 36px 24px 28px; /* extra top room for the checkered strip */
+  font-family: "Press Start 2P", monospace;
+  font-size: 10px;
+  line-height: 1.6;
+  text-transform: uppercase;
+  text-align: left;
+  color: #c0c0c0;
+
+  /* dark tinted glass, but square: no rounded corners in pixel art */
+  background: rgba(26, 26, 26, 0.8);
+  -webkit-backdrop-filter: blur(6px); /* Safari */
+  backdrop-filter: blur(6px);
+  box-shadow:
+    0 -4px 0 0 #c0c0c0,   /* top edge */
+    0 4px 0 0 #c0c0c0,    /* bottom edge */
+    -4px 0 0 0 #c0c0c0,   /* left edge */
+    4px 0 0 0 #c0c0c0,    /* right edge */
+    8px 8px 0 4px rgba(0, 0, 0, 0.5); /* hard pixel drop shadow */
+}
+
+/* checkered flag strip across the top of the card */
+form::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 16px;
+  background-image: repeating-conic-gradient(#1a1a1a 0% 25%, #ffffff 0% 50%);
+  background-size: 16px 16px; /* 8px squares, like big pixels */
+}
+
+/* text fields */
+#username,
+#password {
+  margin: 4px 4px 14px; /* room for the pixel border */
+  padding: 4px 10px;
+  /* VT323 is crisp at 20px; Press Start 2P blurs at sizes that
+     aren't a multiple of 8px and is too wide for typed text */
+  font-family: "VT323", monospace;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 1px;
+  text-transform: none; /* only the labels are uppercase */
+  color: white;
+  caret-color: #ffd60a;
+  background: #333333;
+  border: none;
+  border-radius: 0;
+  outline: none;
+  box-shadow:
+    0 -4px 0 0 #1a1a1a,
+    0 4px 0 0 #1a1a1a,
+    -4px 0 0 0 #1a1a1a,
+    4px 0 0 0 #1a1a1a,
+    inset 4px 4px 0 0 rgba(0, 0, 0, 0.4); /* pixel inner shadow */
+}
+
+/* field you're typing in: headlight-yellow pixel border */
+#username:focus,
+#password:focus {
+  box-shadow:
+    0 -4px 0 0 #ffd60a,
+    0 4px 0 0 #ffd60a,
+    -4px 0 0 0 #ffd60a,
+    4px 0 0 0 #ffd60a,
+    inset 4px 4px 0 0 rgba(0, 0, 0, 0.4);
+}
+
+/* muted brick-red pixel button (a toned-down version of the logo's red) */
+#login-button {
+  margin: 8px 4px 4px;
+  padding: 14px 10px;
+  font-family: inherit;
+  font-size: 12px;
+  text-transform: uppercase;
+  color: white;
+  background: #9e3b33;
+  border: none;
+  border-radius: 0;
+  cursor: pointer;
+  box-shadow:
+    0 -4px 0 0 #1a1a1a,
+    0 4px 0 0 #1a1a1a,
+    -4px 0 0 0 #1a1a1a,
+    4px 0 0 0 #1a1a1a,
+    inset -4px -4px 0 0 #6e2923,   /* darker red, bottom-right: 3D shading */
+    inset 4px 4px 0 0 #bf6158;     /* lighter red, top-left: highlight */
+}
+
+#login-button:hover {
+  background: #ad453c;
+}
+
+/* pressed: shading flips, and the button moves down like a real key */
+#login-button:active {
+  transform: translateY(4px);
+  box-shadow:
+    0 -4px 0 0 #1a1a1a,
+    0 4px 0 0 #1a1a1a,
+    -4px 0 0 0 #1a1a1a,
+    4px 0 0 0 #1a1a1a,
+    inset 4px 4px 0 0 #6e2923;
+}

@@ -1,0 +1,20 @@
+.App {
+  /* fill at least the whole window, so the footer is at the bottom
+     even when the page is short */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.layout {
+  display: flex;
+  justify-content: center; /* center the login form */
+  align-items: flex-start;
+  flex: 1; /* take up the space between the header and footer */
+
+  /* background for the glass form to blur: the car photo under a
+     dark asphalt tint with only a faint hint of red in one corner */
+  background:
+    linear-gradient(135deg, rgba(26, 26, 26, 0.8), rgba(51, 51, 51, 0.65) 60%, rgba(120, 50, 44, 0.55)),
+    url("./img/header-cars.jpg") center / cover;
+}
